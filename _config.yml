@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Vikhil Sonna"
 title_separator          : "-"
 name                     : &name "Vikhil Sonna"
-description              : &description "Vikhil Sonna, PhD candidate in Economics at the Madras School of Economics. Research on agricultural economics, climate change, labour and development."
+description              : &description "Vikhil Sonna, Senior Research Fellow at IIT Madras and PhD candidate in Economics at the Madras School of Economics. Research on agricultural economics, climate change, labour and development."
 url                      : https://GITHUB_USERNAME.github.io
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -26,9 +26,9 @@ author:
   avatar           : "profile.jpg"
   name             : "Vikhil Sonna"
   pronouns         : # example: "she/her"  
-  bio              : "PhD Candidate in Economics"
+  bio              : "Senior Research Fellow, IIT Madras"
   location         : "Chennai, India"
-  employer         : "Madras School of Economics"
+  employer         : "PhD Candidate, Madras School of Economics"
   uri              : # URL
   email            : "phd23vikhil@mse.ac.in"
 

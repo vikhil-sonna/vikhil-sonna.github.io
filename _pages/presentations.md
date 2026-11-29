@@ -7,14 +7,20 @@ classes: wide
 
 <div class="talks" markdown="1">
 
-## Upcoming
+<span class="talks__date">Feb 2027</span>
+: 71st Australasian Agricultural and Resource Economics Society (AARES) Conference, Melbourne
+: Forthcoming
 
-- 71st Australasian Agricultural and Resource Economics Society (AARES) Conference, Melbourne — *forthcoming*
-- 4th Biennial Conference on Development, IGIDR, Mumbai — *forthcoming*
-- 4th SERD Conference, Pannasastra University of Cambodia, Siem Reap — *accepted*
-- Uma Lele Workshop 2026, University of Oxford — *accepted*
+<span class="talks__date">Dec 2026</span>
+: 4th Biennial Conference on Development, IGIDR, Mumbai
+: Forthcoming
 
-## Past
+<span class="talks__date">Dec 2026</span>
+: 4th Southeast Asia Economic Research and Development Conference (SAERD), Pannasastra University of Cambodia, Siem Reap
+: Forthcoming
+
+<span class="talks__date">Aug 2026</span>
+: Uma Lele Workshop 2026, University of Oxford
 
 <span class="talks__date">Apr 2026</span>
 : Meeting of Young Minds, Indian Institute of Technology Bombay
