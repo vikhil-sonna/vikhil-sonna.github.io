@@ -1,0 +1,185 @@
+/* ==========================================================================
+   Research list, home links, presentations, CV embed
+   ========================================================================== */
+
+/* Contact / profile links row on the home page */
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 1.25em 0 1.5em;
+  font-size: 0.9em;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    text-decoration: none;
+
+    &:hover span { text-decoration: underline; }
+  }
+
+  i { width: 1.1em; text-align: center; }
+}
+
+/* Research sections */
+.research {
+  overflow-wrap: anywhere;
+  margin-top: 1em;
+}
+
+.page__content .research__heading {
+  margin: 2em 0 1em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--global-border-color);
+  font-size: 1.2em;
+}
+
+.paper {
+  margin: 0 0 1.4em;
+  padding: 0 0 1.4em;
+  border-bottom: 1px solid var(--global-border-color);
+
+  &:last-child { border-bottom: 0; }
+}
+
+.page__content .paper__title {
+  margin: 0 0 0.3em;
+  font-size: 1em;
+  line-height: 1.45;
+  font-weight: bold;
+
+  a { text-decoration: none; }
+  a:hover { text-decoration: underline; }
+}
+
+.page__content .paper__coauthors,
+.page__content .paper__venue,
+.page__content .paper__links {
+  margin: 0 0 0.3em;
+  font-size: 0.85em;
+  line-height: 1.5;
+}
+
+.page__content .paper__coauthors { color: var(--global-text-color); }
+
+.page__content .paper__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4em;
+  margin-top: 0.5em;
+}
+
+.paper__link {
+  display: inline-block;
+  padding: 0.1em 0.6em;
+  border: 1px solid var(--global-border-color);
+  border-radius: 3px;
+  font-size: 0.9em;
+  text-decoration: none;
+
+  &:hover {
+    border-color: var(--global-base-color);
+    text-decoration: none;
+  }
+}
+
+.paper__details {
+  margin-top: 0.5em;
+
+  summary {
+    width: fit-content;
+    font-size: 0.85em;
+    color: var(--global-base-color);
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+}
+
+.paper__content {
+  padding-top: 0.8em;
+
+  &--figure {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: 1.5rem;
+    align-items: start;
+  }
+}
+
+.page__content .paper__abstract p {
+  margin: 0 0 0.6em;
+  font-size: 0.85em;
+  line-height: 1.7;
+}
+
+.paper__figure {
+  margin: 0;
+
+  img { display: block; width: 100%; height: auto; }
+
+  figcaption {
+    margin-top: 0.5em;
+    font-size: 0.7em;
+    line-height: 1.5;
+  }
+}
+
+@media (max-width: 767px) {
+  .paper__content--figure { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Presentations */
+.talks {
+  ul li { margin-bottom: 0.4em; font-size: 0.95em; }
+
+  dl { margin: 0 0 1.1em; }
+
+  dt { margin: 1.1em 0 0.2em; }
+
+  dd {
+    margin: 0 0 0.15em;
+    font-size: 0.95em;
+
+    & + dd { font-size: 0.85em; font-style: italic; }
+  }
+}
+
+.talks__date {
+  font-size: 0.8em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--global-base-color);
+}
+
+/* CV embed */
+.cv-embed {
+  margin-top: 1em;
+  border: 1px solid var(--global-border-color);
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 80vh;
+    min-height: 500px;
+    border: 0;
+  }
+}
+
+/* Footer in normal flow (the template pins it to the bottom of the screen) */
+.page__footer {
+  position: relative;
+  bottom: auto;
+}
+
+/* Let long sidebar entries (e.g. the institution name) wrap instead of being cut off */
+.author__urls li {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
+
+.page__content .paper__link,
+.page__content .home-links a { text-decoration: none; }

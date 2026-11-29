@@ -1,0 +1,11 @@
+<div class="research">
+{% assign sections = "jmp|Job Market Paper,published|Publications,review|Under Review,wip|Work in Progress" | split: "," %}
+{% for s in sections %}
+  {% assign parts = s | split: "|" %}
+  {% assign papers = site.data.research | where: "group", parts[0] %}
+  {% if papers.size > 0 %}
+  <h2 class="research__heading">{{ parts[1] }}</h2>
+  {% for paper in papers %}{% include research-paper.html paper=paper %}{% endfor %}
+  {% endif %}
+{% endfor %}
+</div>

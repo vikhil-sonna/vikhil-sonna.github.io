@@ -1,0 +1,68 @@
+# Research entries shown on the Home and Research pages.
+#
+# group:     jmp | published | review | wip   (decides the section)
+# title:     paper title
+# coauthors: optional, plain text or HTML links
+# venue:     optional, journal / status line (Markdown allowed, e.g. *Journal*)
+# links:     optional list of {label, url}; shown as small buttons
+# abstract:  optional; if present, an "Abstract" toggle appears
+# image:     optional figure shown next to the abstract, e.g. /images/research/jmp.png
+# image_caption: optional caption for the figure
+
+- id: farm-employers
+  group: jmp
+  title: "Agricultural cash transfers and the rise of farm employers: evidence from India"
+  coauthors: "with Mohit S. and K.S. Kavi Kumar"
+  venue: "Under review, *Economia Politica*"
+  links:
+    - label: "Working paper (SSRN)"
+      url: "http://dx.doi.org/10.2139/ssrn.5844922"
+    - label: "The Policy Edge, Jan 2026"
+      url: "https://www.policyedge.in/p/what-odishas-farm-transfers-reveal"
+  abstract:
+
+- id: input-spending
+  group: published
+  title: "Impact of cash transfer program on agricultural input spending: evidence from Telangana"
+  coauthors: "with K.S. Kavi Kumar"
+  venue: "*Journal of the Asia Pacific Economy*, 2026, 1–22"
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1080/13547860.2026.2627233"
+  abstract:
+
+- id: uct-fiscal
+  group: published
+  title: "Unconditional cash transfers in Indian agriculture: overview and fiscal implications"
+  coauthors: "with K.S. Kavi Kumar"
+  venue: "*Economic and Political Weekly* (Special Article), accepted"
+  abstract:
+
+- id: time-use
+  group: review
+  title: "Impact of cash transfer program on time use patterns of agricultural households: evidence from India"
+  coauthors: "with K.S. Kavi Kumar"
+  venue: "Under review, *Agricultural Economics*"
+  links:
+    - label: "MSE Working Paper 287/2025"
+      url: "https://doi.org/10.2139/ssrn.5378071"
+    - label: "The Policy Edge, Sep 2025"
+      url: "https://www.policyedge.in/p/how-cash-transfer-in-telangana-is"
+  abstract:
+
+- id: jjm
+  group: wip
+  title: "Reduced, not redistributed: the Jal Jeevan Mission and the time cost of water in rural India"
+  coauthors: "with K.S. Kavi Kumar"
+  links:
+    - label: "The Policy Edge, Oct 2026"
+      url: "https://www.policyedge.in/p/how-piped-water-is-changing-the-time-use-patterns-of-rural-women"
+
+- id: heat-labour
+  group: wip
+  title: "Heat stress and labour market outcomes: evidence from India"
+  coauthors: "with S.K. Sahu"
+
+- id: metafrontier
+  group: wip
+  title: "Farm size, productivity and technology gaps in Indian agriculture: a metafrontier analysis across agro-climatic zones"
