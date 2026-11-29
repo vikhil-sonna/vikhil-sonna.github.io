@@ -183,3 +183,27 @@
 
 .page__content .paper__link,
 .page__content .home-links a { text-decoration: none; }
+
+/* CV page buttons */
+.cv-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75em;
+
+  .btn { margin: 0; }
+  i { margin-right: 0.35em; }
+}
+
+.page__content .cv-actions .btn { text-decoration: none; }
+
+.page__content .cv-actions .cv-download,
+.page__content .cv-actions .cv-download:visited {
+  color: var(--global-base-color) !important;
+  background-color: transparent;
+  border: 1px solid var(--global-base-color) !important;
+
+  &:hover {
+    color: #fff !important;
+    background-color: var(--global-base-color);
+  }
+}

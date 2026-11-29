@@ -7,8 +7,11 @@ redirect_from:
   - /resume
 ---
 
-<p><a class="btn btn--primary" href="https://drive.google.com/file/d/1tg0RPAqEVSrrwr3ibx0KnCrTK6fxLhNE/view?usp=sharing" target="_blank" rel="noopener"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download CV (PDF)</a></p>
+<p class="cv-actions">
+  <a class="btn btn--primary" href="{{ '/files/VikhilSonna_CV.pdf' | relative_url }}" target="_blank" rel="noopener"><i class="fas fa-eye" aria-hidden="true"></i> View CV</a>
+  <a class="btn cv-download" href="{{ '/files/VikhilSonna_CV.pdf' | relative_url }}" download="VikhilSonna_CV.pdf"><i class="fas fa-download" aria-hidden="true"></i> Download CV</a>
+</p>
 
 <div class="cv-embed">
-  <iframe src="https://drive.google.com/file/d/1tg0RPAqEVSrrwr3ibx0KnCrTK6fxLhNE/preview" title="Vikhil Sonna CV" loading="lazy" allow="autoplay"></iframe>
+  <iframe src="{{ '/files/VikhilSonna_CV.pdf' | relative_url }}#view=FitH" title="Vikhil Sonna CV" loading="lazy"></iframe>
 </div>
