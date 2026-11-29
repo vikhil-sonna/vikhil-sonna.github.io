@@ -13,10 +13,10 @@ title                    : "Vikhil Sonna"
 title_separator          : "-"
 name                     : &name "Vikhil Sonna"
 description              : &description "Vikhil Sonna, Senior Research Fellow at IIT Madras and PhD candidate in Economics at the Madras School of Economics. Research on agricultural economics, climate change, labour and development."
-url                      : https://GITHUB_USERNAME.github.io
+url                      : https://vikhil-sonna.github.io
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "GITHUB_USERNAME/GITHUB_USERNAME.github.io"
+repository               : "vikhil-sonna/vikhil-sonna.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
