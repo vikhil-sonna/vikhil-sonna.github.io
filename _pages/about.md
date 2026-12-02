@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a Senior Research Fellow at the [Indian Institute of Technology Madras](https://www.iitm.ac.in/) and a PhD candidate in Economics at the [Madras School of Economics](https://www.mse.ac.in/), Chennai. I submitted my doctoral thesis, *“Impact of Unconditional Cash Transfers in Agriculture: Evidence from Indian States”*, in August 2026, and my defence is expected by December 2026.
+I am a Senior Research Fellow at the [Indian Institute of Technology Madras](https://www.iitm.ac.in/) and a PhD candidate in Economics at the [Madras School of Economics](https://www.mse.ac.in/), Chennai. I submitted my doctoral thesis, *“Impact of Unconditional Cash Transfers in Agriculture: Evidence from Indian States”*, in August 2026 and defended it in December 2026.
 
 My research areas are **Agricultural Economics, Economics of Climate Change, Environmental Economics, Labour Economics and Development Economics**.
 
