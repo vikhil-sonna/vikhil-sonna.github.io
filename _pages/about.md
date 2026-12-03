@@ -24,4 +24,6 @@ I hold an M.A. in Applied Economics from Christ University, Bengaluru (2022) and
 
 Since 2024 I have been a Teaching Assistant at the Madras School of Economics for Econometrics, Applied Micro-Econometrics and Statistical Methods. From May 2024 to June 2025 I was part of the Integrated Resource Planning Initiative in Tamil Nadu (WRI India, with Prayas (Energy Group) and EmLab, UC Berkeley).
 
-{% include research-content.html %}
+{% include research-content.html groups="jmp,published,review" %}
+
+<p><a href="{{ '/research/' | relative_url }}">Work in progress and all research &rarr;</a></p>

@@ -1,4 +1,5 @@
 # Research entries shown on the Home and Research pages.
+# The Home page shows jmp, published and review; the Research page also shows wip.
 #
 # group:     jmp | published | review | wip   (decides the section)
 # title:     paper title
@@ -11,58 +12,75 @@
 
 - id: farm-employers
   group: jmp
-  title: "Agricultural cash transfers and the rise of farm employers: evidence from India"
-  coauthors: "with Mohit S. and K.S. Kavi Kumar"
+  title: "Agricultural Cash Transfers and the Emergence of Farm Employers: Evidence from India"
+  coauthors: "with Mohit Sharma and K. S. Kavi Kumar"
   venue: "Under review, *Economia Politica*"
   links:
-    - label: "Working paper (SSRN)"
+    - label: "SSRN Working Paper 5844922"
       url: "http://dx.doi.org/10.2139/ssrn.5844922"
     - label: "The Policy Edge, Jan 2026"
       url: "https://www.policyedge.in/p/what-odishas-farm-transfers-reveal"
-  abstract:
 
 - id: input-spending
   group: published
-  title: "Impact of cash transfer program on agricultural input spending: evidence from Telangana"
-  coauthors: "with K.S. Kavi Kumar"
+  title: "Impact of Cash Transfer Program on Agricultural Input Spending: Evidence from Telangana"
+  coauthors: "with K. S. Kavi Kumar"
   venue: "*Journal of the Asia Pacific Economy*, 2026, 1–22"
   links:
     - label: "Paper"
       url: "https://doi.org/10.1080/13547860.2026.2627233"
-  abstract:
 
 - id: uct-fiscal
   group: published
-  title: "Unconditional cash transfers in Indian agriculture: overview and fiscal implications"
-  coauthors: "with K.S. Kavi Kumar"
-  venue: "*Economic and Political Weekly* (Special Article), accepted"
-  abstract:
+  title: "Unconditional Cash Transfers in Indian Agriculture: Overview and Fiscal Implications"
+  coauthors: "with K. S. Kavi Kumar"
+  venue: "*Economic and Political Weekly*, accepted"
 
 - id: time-use
   group: review
-  title: "Impact of cash transfer program on time use patterns of agricultural households: evidence from India"
-  coauthors: "with K.S. Kavi Kumar"
+  title: "Impact of Cash Transfer Program on Time-Use Patterns of Agricultural Households: Evidence from India"
+  coauthors: "with K. S. Kavi Kumar"
   venue: "Under review, *Agricultural Economics*"
   links:
     - label: "MSE Working Paper 287/2025"
       url: "https://doi.org/10.2139/ssrn.5378071"
     - label: "The Policy Edge, Sep 2025"
       url: "https://www.policyedge.in/p/how-cash-transfer-in-telangana-is"
-  abstract:
+
+- id: one-frontier
+  group: wip
+  title: "Does One Frontier Fit All? Agro-climatic Heterogeneity and Efficiency of Indian Farm Households"
+  coauthors: "with K. S. Kavi Kumar, Aritri Chakravarty and Surabhi M"
+
+- id: hot-weeks
+  group: wip
+  title: "Hot Weeks and Short Days: Heat Exposure and Labour Supply in India"
+  coauthors: "with Santosh Kumar Sahu"
+
+- id: climate-adaptation-mra
+  group: wip
+  title: "What Drives Climate Adaptation Among Farmers in India? A Systematic Review and Meta-Regression Analysis"
+  coauthors: "with Santosh Kumar Sahu"
+
+- id: heat-micronutrients
+  group: wip
+  title: "Contemporaneous Heat and Micronutrient Adequacy in Indian Households"
+  coauthors: "with Surabhi M and Chandhini Anbalagan"
+
+- id: hot-nights
+  group: wip
+  title: "Hot Nights, Tired Days: Heat Stress, Sleep and Productivity in India"
+  coauthors: "with Sonali Mishra"
 
 - id: jjm
   group: wip
-  title: "Reduced, not redistributed: the Jal Jeevan Mission and the time cost of water in rural India"
-  coauthors: "with K.S. Kavi Kumar"
+  title: "Reduced, Not Redistributed: The Jal Jeevan Mission and the Time Cost of Water in Rural India"
+  coauthors: "with K. S. Kavi Kumar"
   links:
     - label: "The Policy Edge, Oct 2026"
       url: "https://www.policyedge.in/p/how-piped-water-is-changing-the-time-use-patterns-of-rural-women"
 
-- id: heat-labour
+- id: pollution-child-health
   group: wip
-  title: "Heat stress and labour market outcomes: evidence from India"
-  coauthors: "with S.K. Sahu"
-
-- id: metafrontier
-  group: wip
-  title: "Farm size, productivity and technology gaps in Indian agriculture: a metafrontier analysis across agro-climatic zones"
+  title: "Double Burden of Pollution and Child Health Outcomes in India"
+  coauthors: "with Surabhi M and Chandhini Anbalagan"
